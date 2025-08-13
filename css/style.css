@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.nav {
+    background-color: rgb(170, 169, 169);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.petlo {
+    position: relative;
+    left: 20px;
+}
+
+.login {
+    color: white;
+    background-color: rgb(53, 115, 231);
+    margin-right: 40px;
+    height: 40px;
+    width: 110px;
+}
+
+input {
+    padding: 5px;
+    width: 700px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.gato {
+    height: 200px;
+    width: 1100px;
+    position: relative;
+    left: 60px;
+    margin-top: 50px;
+    padding-top: 20px;
+    padding-left: 20px;
+    border: 1px solid;
+}
+
+.perro {
+    height: 200px;
+    width: 1100px;
+    position: relative;
+    left: 60px;
+    margin-top: 50px;
+    padding-top: 20px;
+    padding-left: 20px;
+    border: 1px solid;
+}
+
+.add {
+    position: relative;
+    left: 1250px;
+    bottom: 493px;
+    border: 1px solid;
+    width: 600px;
+    height: 150px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.add-definition {
+    height: 40px;
+    width: 450px;
+    background-color: green;
+    color: white;
+}
+
+.like {
+    background-color: rgb(243, 243, 150);
+    width: 90px;
+    height: 30px;
+}
+
+.like2 {
+    background-color: rgb(243, 243, 150);
+    width: 90px;
+    height: 30px;
+}
